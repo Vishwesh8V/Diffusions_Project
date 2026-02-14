@@ -1,0 +1,13 @@
+{
+  "num_samples": 50,
+  "total_tokens": 1098,
+  "avg_easy": 4.1597139451728244,
+  "avg_medium": 47.05882352941177,
+  "avg_difficult": 87.8701923076923,
+  "count_easy": 839,
+  "count_medium": 51,
+  "count_difficult": 208,
+  "perc_easy": 76.41165755919855,
+  "perc_medium": 4.644808743169399,
+  "perc_difficult": 18.94353369763206
+}

@@ -1,0 +1,14 @@
+{
+  "solver": "DDPM",
+  "num_samples": 50,
+  "total_tokens": 1050,
+  "avg_easy": 39.98989898989899,
+  "avg_medium": 493.88461538461536,
+  "avg_difficult": 956.9310344827586,
+  "count_easy": 792,
+  "count_medium": 26,
+  "count_difficult": 232,
+  "perc_easy": 75.42857142857143,
+  "perc_medium": 2.4761904761904763,
+  "perc_difficult": 22.095238095238095
+}
